@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="teal-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg-grad)" rx="15" />
+  
+  <!-- Wave backdrop representing biology/chemistry -->
+  <path d="M0,250 Q150,150 300,250 T600,250 L600,400 L0,400 Z" fill="#0f172a" opacity="0.5" />
+  
+  <!-- Pill and Cross Icon -->
+  <g transform="translate(240, 80)">
+    <!-- Heartbeat Line -->
+    <path d="M-80,80 L-40,80 L-30,50 L-20,110 L-10,70 L0,90 L10,80 L50,80" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" />
+    
+    <!-- Outer medical ring -->
+    <circle cx="60" cy="70" r="65" fill="none" stroke="url(#teal-grad)" stroke-width="4" stroke-dasharray="8 6" />
+    
+    <!-- Cross -->
+    <path d="M45,70 L75,70 M60,55 L60,85" stroke="#ffffff" stroke-width="10" stroke-linecap="round" />
+    
+    <!-- Pill -->
+    <g transform="translate(5, 5) rotate(45)">
+      <!-- Pill Capsule Left -->
+      <path d="M20,20 C20,5 35,5 35,20 L35,50 C35,65 20,65 20,50 Z" fill="#f43f5e" />
+      <!-- Pill Capsule Right -->
+      <path d="M35,20 C35,5 50,5 50,20 L50,50 C50,65 35,65 35,50 Z" fill="#ffffff" />
+      <!-- Pill Details -->
+      <line x1="35" y1="5" x2="35" y2="65" stroke="#1e293b" stroke-width="2" />
+    </g>
+  </g>
+  
+  <text x="300" y="310" text-anchor="middle" fill="#ffffff" font-family="'Outfit', sans-serif" font-size="28" font-weight="bold" letter-spacing="2">MEDINFO</text>
+  <text x="300" y="335" text-anchor="middle" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="14">Drug &amp; Medicine Directory Portal</text>
+  <text x="300" y="360" text-anchor="middle" fill="#2dd4bf" font-family="'Inter', sans-serif" font-size="12" font-weight="bold">HTML • CSS • JAVASCRIPT</text>
+</svg>

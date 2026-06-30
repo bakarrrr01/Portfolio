@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <radialGradient id="red-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="blood-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#991b1b" />
+      <stop offset="100%" stop-color="#450a0a" />
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#000000" rx="15" />
+  <!-- Blood Red Radial Center Glow -->
+  <circle cx="300" cy="180" r="220" fill="url(#red-glow)" />
+  
+  <!-- Creepy Tree/Branch silhouettes or Scratch Marks -->
+  <path d="M50,300 Q150,220 180,100 M80,350 Q200,280 230,120 M120,380 Q250,320 280,180" fill="none" stroke="#1c1917" stroke-width="8" stroke-linecap="round" opacity="0.7" />
+  <path d="M550,300 Q450,220 420,100 M520,350 Q400,280 370,120" fill="none" stroke="#1c1917" stroke-width="8" stroke-linecap="round" opacity="0.7" />
+  
+  <!-- Scratch Marks representing Redrum theme -->
+  <g stroke="#ef4444" stroke-width="6" stroke-linecap="round" opacity="0.8">
+    <!-- Slash 1 -->
+    <path d="M220,100 L180,180" />
+    <!-- Slash 2 -->
+    <path d="M250,90 L220,190" />
+    <!-- Slash 3 -->
+    <path d="M280,105 L260,175" />
+    <!-- Slash 4 -->
+    <path d="M310,95 L300,185" />
+  </g>
+  
+  <!-- Text REDRUM -->
+  <text x="300" y="270" text-anchor="middle" fill="#dc2626" font-family="'Courier New', monospace" font-size="54" font-weight="900" letter-spacing="8" filter="drop-shadow(0px 0px 10px #ef4444)">REDRUM</text>
+  <text x="300" y="315" text-anchor="middle" fill="#ef4444" font-family="'Courier New', monospace" font-size="16" letter-spacing="4">MURDER BACKWARDS</text>
+  <text x="300" y="355" text-anchor="middle" fill="#78716c" font-family="'Inter', sans-serif" font-size="14">Unity 3D Horror Survival Game</text>
+</svg>

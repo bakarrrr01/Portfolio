@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="50%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="50%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bg)" />
+  <!-- Certificate Border -->
+  <rect x="25" y="25" width="750" height="500" rx="15" fill="none" stroke="url(#border-grad)" stroke-width="6" />
+  <rect x="35" y="35" width="730" height="480" rx="10" fill="none" stroke="#1e293b" stroke-width="2" />
+  
+  <!-- Corner Ornaments -->
+  <path d="M45,85 L45,45 L85,45" fill="none" stroke="url(#gold-grad)" stroke-width="4" />
+  <path d="M755,85 L755,45 L715,45" fill="none" stroke="url(#gold-grad)" stroke-width="4" />
+  <path d="M45,465 L45,505 L85,505" fill="none" stroke="url(#gold-grad)" stroke-width="4" />
+  <path d="M755,465 L755,505 L715,505" fill="none" stroke="url(#gold-grad)" stroke-width="4" />
+  
+  <!-- Content -->
+  <g text-anchor="middle" font-family="'Outfit', sans-serif" fill="#ffffff">
+    <text x="400" y="100" font-size="20" letter-spacing="6" fill="#a5b4fc" font-weight="bold">CERTIFICATE OF ACHIEVEMENT</text>
+    <text x="400" y="160" font-size="14" fill="#94a3b8" letter-spacing="1">THIS IS PROUDLY PRESENTED TO</text>
+    <!-- Recipient -->
+    <text x="400" y="230" font-size="38" font-weight="bold" fill="url(#gold-grad)" letter-spacing="2">Abubakar Ishaq</text>
+    <line x1="200" y1="250" x2="600" y2="250" stroke="#334155" stroke-width="2" />
+    
+    <!-- Detail -->
+    <text x="400" y="300" font-size="16" fill="#e2e8f0" font-family="'Inter', sans-serif">For successfully completing the software engineering credentials</text>
+    <text x="400" y="325" font-size="16" fill="#e2e8f0" font-family="'Inter', sans-serif">and demonstrating excellence in modern web application development.</text>
+    
+    <!-- Verification -->
+    <text x="400" y="440" font-size="12" fill="#64748b" font-family="monospace">CREDENTIAL ID: AIS-SEC-2026-0042</text>
+  </g>
+  
+  <!-- Seal Badge -->
+  <g transform="translate(130, 390)">
+    <circle cx="40" cy="40" r="35" fill="url(#gold-grad)" />
+    <!-- Ribbons -->
+    <path d="M25,65 L15,95 L40,80 L65,95 L55,65" fill="#d97706" opacity="0.8" />
+    <circle cx="40" cy="40" r="28" fill="#1e1b4b" />
+    <path d="M30,40 L37,47 L50,33" fill="none" stroke="url(#gold-grad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  
+  <!-- Signature Lines -->
+  <g stroke="#334155" stroke-width="1.5" stroke-linecap="round">
+    <line x1="530" y1="430" x2="670" y2="430" />
+    <text x="600" y="450" fill="#94a3b8" font-size="13" font-family="'Inter', sans-serif" text-anchor="middle">Authorized Signature</text>
+    <!-- Stylized signature -->
+    <path d="M540,420 Q570,390 590,410 T640,410 Q660,400 665,420" fill="none" stroke="#6366f1" stroke-width="2" />
+  </g>
+</svg>

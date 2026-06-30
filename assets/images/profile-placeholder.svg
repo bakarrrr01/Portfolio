@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="avatar-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" rx="30" fill="url(#bg-grad)" />
+  <circle cx="250" cy="250" r="160" fill="none" stroke="url(#avatar-grad)" stroke-width="4" stroke-dasharray="10 5" filter="url(#glow)" />
+  <circle cx="250" cy="250" r="140" fill="#1e293b" opacity="0.8" />
+  <!-- Stylized Programmer Avatar -->
+  <g transform="translate(150, 140)">
+    <!-- Head -->
+    <circle cx="100" cy="80" r="45" fill="url(#avatar-grad)" />
+    <!-- Glasses -->
+    <rect x="75" y="70" width="22" height="15" rx="3" fill="none" stroke="#ffffff" stroke-width="3" />
+    <rect x="103" y="70" width="22" height="15" rx="3" fill="none" stroke="#ffffff" stroke-width="3" />
+    <line x1="97" y1="77" x2="103" y2="77" stroke="#ffffff" stroke-width="3" />
+    <!-- Body / Shoulders -->
+    <path d="M10,180 C10,130 50,120 100,120 C150,120 190,130 190,180 Z" fill="url(#avatar-grad)" />
+    <!-- Code Symbol on Chest -->
+    <path d="M85,150 L75,155 L85,160 M115,150 L125,155 L115,160 M102,147 L98,163" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
